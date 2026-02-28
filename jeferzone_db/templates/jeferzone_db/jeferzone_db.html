@@ -1,0 +1,146 @@
+{% extends "jeferzone_db/db_admin_layout.html" %}
+{%load static%}
+{% block main %}
+
+    <section class="db-admin-wrapper">
+
+        <div class="db-title fs7"> Jeferzone Database </div>
+        
+        <div class="main-center-stage">
+
+            <div class = "button-box">
+                <div class="db-button-row">
+                    <a href="{% url 'jeferzone_db:clear_db' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class=" active fs3" >Wipe DB</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="db-button-row">  
+
+                    <a href="{% url 'jeferzone_db:reset_users' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="active fs3">Reset Users</span>
+                        </div>
+                    </a>
+
+                    <a href="{% url 'jeferzone_db:delete_users' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="active fs3">Delete Users</span>
+
+                        </div>
+                    </a>
+
+                    <a href="{% url 'jeferzone_db:reset_profiles' %}">
+                        <div class="curtain-btn db-button">
+                            <div class='curtain-btn-hover-state' ></div>
+                            <span class="active fs3">Reset Profiles</span>
+                        </div>
+                    </a>    
+
+                    <a href="{% url 'jeferzone_db:delete_profiles' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="active fs3">Delete Profiles</span>
+                        </div>
+                    </a>  
+
+                    <a href="{% url 'jeferzone_db:reset_su' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="active fs3">Reset DoodleBoss</span>
+
+                        </div>
+                    </a> 
+                </div>
+
+
+
+
+
+                <div class="db-button-row">
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+
+                    
+                </div>
+                
+                <div class="db-button-row">
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+                    
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+                    
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a>
+
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+
+                    <a href="{% url 'jeferzone_db:inactive' %}">
+                        <div class="curtain-btn db-button">
+                            <div class="curtain-btn-hover-state" ></div>
+                            <span class="inactive fs3">Inactive</span>
+                        </div>
+                    </a> 
+                </div>
+                <div class="db-button-row">
+                    <div class="footer fs3">{{message}}</div>
+                </div>
+            </div>
+
+        </div>
+    
+    </section>
+    
+ 
+    
+
+
+{% endblock %}

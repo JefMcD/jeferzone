@@ -1,0 +1,40 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+
+  <head>
+      <meta charset="UTF-8" />
+      {% comment %} <link rel="icon" href="data:,"> {% endcomment %}
+      {% comment %} <link rel="icon" type="image/svg+xml" href="{% static 'jeferzone_app/images/christmas_star.svg' %}" /> {% endcomment %}
+      {% comment %} <link rel="icon" type="image/svg+xml" href="{% static 'jeferzone_app/images/splat-icon.svg' %}" /> {% endcomment %}
+      <link rel="icon" type="image/svg+xml" href="{% static 'jeferzone_app/images/splat-icon-s.svg' %}" />
+      
+      
+      <link rel="stylesheet" href="{% static 'jeferzone_app/css/index.css' %}" />
+
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta name="keywords" content="Jeferzone artist">
+      <meta name="robots" content="index, follow">
+      {% comment %} <meta name="google-site-verification" content="rxUHMq-8kzWdNQY2Z2LQndKTPdb8R4uMep0CjQBVWJg" /> {% endcomment %}
+  
+      {% block title %} {% endblock %}
+      {% block description %} {% endblock%}
+
+  </head>
+
+
+
+  <body>
+    <div class="flex-container"> <!-- sketchDrawDoodle.scss -->
+      <div class = "app-container"> <!-- sketchDrawDoodle.scss -->
+
+        {% block ActiveSection %}
+        {% endblock %}
+      </div>
+    </div>
+
+  </body>
+
+</html>

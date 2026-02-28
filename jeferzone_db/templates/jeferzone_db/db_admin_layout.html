@@ -1,0 +1,15 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>{% block title %}jeferzone_db Database Admin{% endblock %}</title>
+         <link href="{% static 'jeferzone_db/css/style.css' %}" rel="stylesheet">
+    </head>
+    <body>
+        <div>
+            {% block main %}
+            {% endblock %}
+        </div>
+    </body>
+</html>

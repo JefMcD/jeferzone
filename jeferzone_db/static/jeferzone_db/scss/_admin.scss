@@ -1,0 +1,194 @@
+
+@use 'theme';
+@use 'fonts';
+
+
+.db-admin-wrapper{
+    position: relative;
+    display: block;
+
+    width: 100vw;
+    height: 100vh;
+
+    background-color:theme.$purple-004;
+    //border: 2px solid theme.$red-001;
+}
+.db-title{
+    position: display;
+    display: block;
+    height: 3rem;
+    width: 100%;
+    max-width: 60rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0.5rem;
+    font-family: fonts.$writing;
+    color: theme.$pink-002;
+    background-color: theme.$purple-003;
+
+    //border: 2px solid theme.$green-001;
+}
+
+.main-center-stage{
+    position:relative;
+    display: flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+
+    top: 0em;
+    left: 0;
+    width: 100%;
+    max-width: 60rem;
+    height: calc(100% - 3rem);
+
+    background-color: theme.$turq-002;
+    border-top: 1px solid theme.$turq-001;
+}
+
+.button-box{
+    position: relative;
+    display: block;
+ 
+    width: 100% ; 
+    height: auto;
+    overflow: hidden; 
+
+    //border: 2px solid theme.$purple-001;
+}
+
+.db-button-row{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;  
+    height: auto;
+    padding: 0.4rem 0.2rem;
+    //border: 2px solid theme.$turq-002; 
+}
+
+
+.curtain-btn {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    width: 5rem;
+    height: 3rem;
+    top: 0rem;
+    left: 0rem;
+    margin: 0.1rem;
+    padding: 0.2rem;
+
+    background-color: theme.$dk-003;
+    border-style: solid;
+    border-color: theme.$lt-003;
+    border-width: 2px;
+    border-radius: 0.35rem;
+
+    text-align: center;
+    cursor: pointer;
+    overflow:hidden;
+    z-index: 1;
+
+    .active{
+        font-family: fonts.$writing;
+        font-size: 0.5rem;
+        line-height: auto;
+        font-weight:400px;
+        z-index: 1;
+        color:theme.$red-003;
+        transition-property: color, z-index;
+        transition-timing-function: ease-out;
+        transition-duration: 350ms;
+
+        padding: 0;
+        //border: 2px solid white;
+    }
+    .inactive{
+        color: theme.$grey-004;
+    }
+
+
+
+    .curtain-btn-hover-state {
+        position: absolute;
+        display: inline-block;
+    
+        width: 100%;
+        height: 100%;
+    
+        top: 100%;
+        left: 0;
+    
+        background-color:theme.$lt-003;
+    
+        transform: translateY(0);
+        transition-property: color,  background-color, transform;
+        transition-timing-function: ease-out;
+        transition-duration: 300ms;
+        transition-delay: 200ms;
+    
+        cursor: none;
+        pointer-events: none;
+        z-index: -1;
+    
+    }
+    
+
+}
+
+.curtain-btn:hover .curtain-btn-hover-state{
+    background-color:theme.$lt-002;
+    transform: translateY(-100%);
+    transition-duration: 500ms;
+
+    transition-property: color, background-color, transform;
+    transition-timing-function: ease-out;
+    transition-duration: 300ms;
+    transition-delay: 200ms;
+
+}
+
+.curtain-btn:hover .active {
+    color: theme.$turq-001;
+    z-index: 3;
+}
+
+
+.db-button{
+    width: 7rem;
+    height: 3rem;
+    padding-top: 0.2rem;
+    background-color: theme.$dk-002;
+    border-style: solid;
+    border-color: theme.$purple-003;
+    border-width: 2px;
+    border-radius: 0.35rem;
+
+}
+
+.footer{
+    position: relative;
+    display: flex;
+    flex-wrap:wrap;
+
+    font-family: fonts.$writing;
+    color: theme.$lt-003;
+
+    width: 40rem;
+    min-height: 3rem;
+    padding: 0.2rem;
+    height: auto;
+    overflow: auto;
+    border: 2px solid theme.$purple-001;
+}
+
+
+
+
+

@@ -1,0 +1,519 @@
+::-moz-selection { /* Code for Firefox */
+  color: #fffcf5;
+  background: #cca845;
+}
+
+::selection {
+  color: #fffcf5;
+  background: #cca845;
+}
+
+@font-face {
+  font-family: drybrush;
+  src: url("../fonts/woff2/drybrush.woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: zallord;
+  src: url("../fonts/woff2/Zallord.woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: caveatReg;
+  src: url("../fonts/woff2/Caveat-Regular.woff2");
+}
+@font-face {
+  font-family: caveatMed;
+  src: url("../fonts/woff2/Caveat-Medium.woff2");
+}
+@font-face {
+  font-family: caveatSemi;
+  src: url("../fonts/woff2/Caveat-SemiBold.woff2");
+}
+@font-face {
+  font-family: caveatVariable;
+  src: url("../fonts/woff2/Caveat-Variable.woff2");
+}
+@font-face {
+  font-family: architectsDoge;
+  src: url("../fonts/woff2/Architects-Doge.woff2");
+}
+@font-face {
+  font-family: indieFlower;
+  src: url("../fonts/woff/indieFlower.woff");
+}
+@font-face {
+  font-family: amaticReg;
+  src: url("../fonts/woff2/amatic-reg.woff2");
+}
+@font-face {
+  font-family: amaticBold;
+  src: url("../fonts/woff2/amatic-bold.woff2");
+}
+.db-admin-wrapper {
+  position: relative;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background-color: #57005a;
+}
+
+.db-title {
+  position: display;
+  display: block;
+  height: 3rem;
+  width: 100%;
+  max-width: 60rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0.5rem;
+  font-family: architectsDoge, indieFlower, Arial, sans-serif;
+  color: #ffadfb;
+  background-color: #ad00b3;
+}
+
+.main-center-stage {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  top: 0em;
+  left: 0;
+  width: 100%;
+  max-width: 60rem;
+  height: calc(100% - 3rem);
+  background-color: rgb(14, 137, 168);
+  border-top: 1px solid rgb(99, 190, 212);
+}
+
+.button-box {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.db-button-row {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  padding: 0.4rem 0.2rem;
+}
+
+.curtain-btn {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 5rem;
+  height: 3rem;
+  top: 0rem;
+  left: 0rem;
+  margin: 0.1rem;
+  padding: 0.2rem;
+  background-color: #966e00;
+  border-style: solid;
+  border-color: #e6dbbd;
+  border-width: 2px;
+  border-radius: 0.35rem;
+  text-align: center;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+}
+.curtain-btn .active {
+  font-family: architectsDoge, indieFlower, Arial, sans-serif;
+  font-size: 0.5rem;
+  line-height: auto;
+  font-weight: 400px;
+  z-index: 1;
+  color: #860053;
+  transition-property: color, z-index;
+  transition-timing-function: ease-out;
+  transition-duration: 350ms;
+  padding: 0;
+}
+.curtain-btn .inactive {
+  color: #8d8d8d;
+}
+.curtain-btn .curtain-btn-hover-state {
+  position: absolute;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  top: 100%;
+  left: 0;
+  background-color: #e6dbbd;
+  transform: translateY(0);
+  transition-property: color, background-color, transform;
+  transition-timing-function: ease-out;
+  transition-duration: 300ms;
+  transition-delay: 200ms;
+  cursor: none;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.curtain-btn:hover .curtain-btn-hover-state {
+  background-color: #fff9e9;
+  transform: translateY(-100%);
+  transition-duration: 500ms;
+  transition-property: color, background-color, transform;
+  transition-timing-function: ease-out;
+  transition-duration: 300ms;
+  transition-delay: 200ms;
+}
+
+.curtain-btn:hover .active {
+  color: rgb(99, 190, 212);
+  z-index: 3;
+}
+
+.db-button {
+  width: 7rem;
+  height: 3rem;
+  padding-top: 0.2rem;
+  background-color: #dba203;
+  border-style: solid;
+  border-color: #ad00b3;
+  border-width: 2px;
+  border-radius: 0.35rem;
+}
+
+.footer {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: architectsDoge, indieFlower, Arial, sans-serif;
+  color: #e6dbbd;
+  width: 40rem;
+  min-height: 3rem;
+  padding: 0.2rem;
+  height: auto;
+  overflow: auto;
+  border: 2px solid #ff40f5;
+}
+
+/*********************************************************
+***
+***  General Styles and default settings for App
+***
+*********************************************************/
+*,
+*::after,
+*::before {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  display: block;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-family: architectsDoge, indieFlower, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+div {
+  padding: 0;
+  margin: 0;
+  height: auto;
+  width: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: zallord, Arial, sans-serif;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+h2,
+h3 p {
+  margin-bottom: 1rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: #ff40f5;
+  cursor: pointer;
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: ease-in-out;
+}
+
+a:hover,
+a:focus,
+a:target {
+  color: rgb(99, 190, 212);
+}
+
+ul {
+  list-style: none;
+}
+
+/* Utility Classes */
+.bg-light {
+  color: #cca845;
+  background-color: #fffcf5;
+}
+
+.bg-middle {
+  color: #fff9e9;
+  background-color: #cca845;
+}
+
+.bg-dark {
+  color: #e6dbbd;
+  background-color: #966e00;
+}
+
+.bg-accent {
+  color: #fffcf5;
+  background-color: #523c00;
+}
+
+.image-fill {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+/* Scrollbars */
+/* Works on Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cca845 #fffcf5;
+}
+
+/* Works on Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 12px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #fffcf5;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #cca845;
+  border-radius: 20px;
+  border: 3px solid #fffcf5;
+}
+
+/* end scrollbars */
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select,
+section {
+  font: inherit;
+}
+
+fieldset {
+  border: 0;
+  border-radius: 0;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  display: none;
+  margin: 0;
+}
+
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  cursor: pointer;
+  display: block;
+  width: 8px;
+  color: #333;
+  text-align: center;
+  position: relative;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.text-container {
+  display: block;
+  position: relative;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+  width: 100%;
+  height: auto;
+  min-height: 2rem;
+  overflow: hidden;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.header {
+  height: 3rem;
+  font-family: zallord, Arial, sans-serif;
+  line-height: 2.8rem;
+}
+
+.writing {
+  font-family: architectsDoge, indieFlower, Arial, sans-serif;
+  color: #382900;
+  font-weight: 400;
+}
+
+.writing-bold {
+  font-family: architectsDoge, indieFlower, Arial, sans-serif;
+  color: #382900;
+  font-weight: 800;
+}
+
+.regular-text {
+  font-family: caveatReg, indieFlower, Arial, sans-serif;
+  color: #382900;
+}
+
+.bold-text {
+  font-family: caveatBold, indieFlower, Arial, sans-serif;
+  color: #382900;
+}
+
+.light-text {
+  font-family: caveatReg, indieFlower, Arial, sans-serif;
+  font-weight: 200;
+  color: #382900;
+}
+
+.emphasis {
+  font-family: caveatreg, indieFlower, Arial, sans-serif;
+  color: #d800cd;
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: ease-in-out;
+}
+
+.subtext {
+  font-family: caveatreg, indieFlower, Arial, sans-serif;
+  color: rgb(1, 75, 94);
+}
+
+.text-link {
+  transition-property: color;
+  transition-duration: 250ms;
+  transition-timing-function: ease-in-out;
+}
+
+.text-link:hover,
+.text-link:focus,
+.text-link:target {
+  color: #d800cd;
+}
+
+.small-font {
+  font-size: 0.5rem !important;
+}
+
+.medium-font {
+  font-size: 1rem !important;
+}
+
+.large-font {
+  font-size: 2.5rem !important;
+}
+
+.fs1 {
+  font-size: 0.6rem !important;
+}
+
+.fs2 {
+  font-size: 0.8rem !important;
+}
+
+.fs3 {
+  font-size: 1rem !important;
+}
+
+.fs4 {
+  font-size: 1.2rem !important;
+}
+
+.fs5 {
+  font-size: 1.4rem !important;
+}
+
+.fs6 {
+  font-size: 1.6rem !important;
+}
+
+.fs7 {
+  font-size: 1.8rem !important;
+}
+
+.fs8 {
+  font-size: 2rem !important;
+}
+
+.fs9 {
+  font-size: 2.2rem !important;
+}
+
+.thin-line {
+  font-weight: 200 !important;
+}
+
+.normal-line {
+  font-weight: 400 !important;
+}
+
+.thick-line {
+  font-weight: 500 !important;
+}
+
+.bold-line {
+  font-weight: 700 !important;
+}
+
+.piczorg-viewport {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  color: #fff;
+  background-color: rgb(14, 137, 168);
+  border: 2px solid #d1e794;
+}
+
+/*# sourceMappingURL=style.css.map */

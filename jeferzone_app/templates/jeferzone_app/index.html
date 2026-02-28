@@ -1,0 +1,28 @@
+
+{% extends "jeferzone_app/main_layout.html" %}
+{% load static %}
+<!-- 
+    This  is  the static HTML file that is the front page to the app.
+    Provides useful information to first time users providing the gateway to the SketchDrawDoodle App
+    Is the first page for users and is indexable by crawlers
+-->
+
+
+    {% block title %}<title>JEFERZONE!</title>{% endblock %}
+    {% block description %}<meta name="description" content="Art Practice App with Millions of Epic References and Practice drills. Free for all!.">{% endblock %}
+
+    {% block ActiveSection %}
+          
+          <div class="main-panel">
+
+
+              {{message}}
+              
+
+  
+
+          </div> 
+            {% comment %} End main-panel {% endcomment %}
+
+{% endblock %}
+
